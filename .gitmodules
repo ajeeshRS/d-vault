@@ -1,0 +1,6 @@
+[submodule "anchor-vault"]
+	path = anchor-vault
+	url = https://github.com/ajeeshRS/anchor-vault.git
+[submodule "anchor-vault-fe"]
+	path = anchor-vault-fe
+	url = https://github.com/ajeeshRS/anchor-vault-fe.git
